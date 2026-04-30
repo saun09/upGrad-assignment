@@ -165,10 +165,8 @@ mock-interview-coach/
 
 ### Transcript 1 — Strong Candidate (Product Manager, Behavioral)
 
->============================================================
   Practice interviews powered by multi-agent AI.
   Get scored on clarity, depth, structure & more.
-============================================================
 
 Let's set up your interview session.
 
@@ -241,9 +239,7 @@ You've outlined a thoughtful and collaborative approach to communicating your de
 🎙  Interviewer:
 That's a comprehensive and forward-thinking perspective on the essential skills and qualities for a Product Manager. I appreciate your emphasis on ongoing learning, adaptability, and the importance of staying user-centric. It's been a pleasure discussing your approach to product management with you, and I'm impressed by your thoughtful and well-structured responses throughout our conversation. That wraps up my questions for today; thank you for sharing your insights and experiences, and you'll hear feedback shortly.
 
-------------------------------------------------------------
 Interview complete. Generating your feedback report...
-------------------------------------------------------------
 
 
   📋  FEEDBACK REPORT
@@ -414,9 +410,7 @@ That's a reasonable approach, considering the need for indexing on columns used 
   [Score: 2/5 — The candidate recognizes the potential trade-off between indexing and update performance but fails to provide a clear solution or alternative approaches to handle the new report requirement.]
 
 
-------------------------------------------------------------
 Interview complete. Generating your feedback report...
-------------------------------------------------------------
 
 
   📋  FEEDBACK REPORT
@@ -598,9 +592,7 @@ That's a comprehensive and thoughtful approach to handling nested objects in the
   [Score: 5/5 — The candidate demonstrated a comprehensive approach to designing and implementing an interactive feature, considering both technical and user experience aspects, and showed a clear understanding of performance optimization and accessibility.]
 
 
-------------------------------------------------------------
 Interview complete. Generating your feedback report...
-------------------------------------------------------------
 
 
   📋  FEEDBACK REPORT
