@@ -191,13 +191,10 @@ Let's set up your interview session.
 
     Press Enter when you're ready to begin...
 
-============================================================
   MOCK INTERVIEW SESSION STARTING
-============================================================
   Role: Product Manager
   Focus: behavioral
   Background: Not provided
-============================================================
 
 
 🎙  Interviewer:
@@ -249,9 +246,7 @@ Interview complete. Generating your feedback report...
 ------------------------------------------------------------
 
 
-============================================================
   📋  FEEDBACK REPORT
-============================================================
 
 # Mock Interview Feedback Report
 **Role:** Product Manager | **Focus:** Behavioral | **Overall Score:** 5/5
