@@ -291,10 +291,7 @@ Given the exceptional performance, areas for improvement are minimal and primari
 ## One Thing to Remember
 The key to sustained success in product management is continuous learning and adaptation. Stay close to your users, regularly reflect on product decisions and outcomes, and actively seek feedback to refine your approach and remain effective in a rapidly evolving technological landscape.
 
-============================================================
 ✅  Report saved to: feedback_product_manager_20260430_160520.md
-============================================================
-
 ## Performance Summary
 The candidate demonstrated exceptional performance throughout the interview, consistently providing clear, structured, and relevant answers that showcased their experience and approach to product management. With an average score of 5 across all dimensions, the candidate exceeded expectations in terms of clarity, depth, relevance, structure, and confidence. The interview highlighted the candidate's ability to articulate complex ideas, balance competing priorities, and drive decision-making with data and user-centricity.
 
@@ -355,13 +352,10 @@ Let's set up your interview session.
 
     Press Enter when you're ready to begin...
 
-============================================================
   MOCK INTERVIEW SESSION STARTING
-============================================================
   Role: Data Analyst
   Focus: technical
   Background: Not provided
-============================================================
 
 
 🎙  Interviewer:
@@ -425,9 +419,7 @@ Interview complete. Generating your feedback report...
 ------------------------------------------------------------
 
 
-============================================================
   📋  FEEDBACK REPORT
-============================================================
 
 # Mock Interview Feedback Report
 **Role:** Data Analyst | **Focus:** technical | **Overall Score:** 2.7/5
@@ -473,9 +465,8 @@ The candidate demonstrated a solid foundation in data analysis tools, including 
 ## One Thing to Remember
 To significantly improve their technical interview performance, the candidate should focus on developing a deeper understanding of complex technical concepts, such as indexing and query optimization, and practicing applying these concepts to real-world scenarios. By doing so, they will be able to provide more confident and practical solutions to technical problems, which will improve their overall performance and increase their chances of success in a technical interview. Additionally, the candidate should remember that practice and feedback are key to improving confidence and technical skills, and they should seek out opportunities to practice and receive feedback on their performance. 
 
-============================================================
 ✅  Report saved to: feedback_data_analyst_20260430_160831.md
-============================================================
+
 
 
 ## Performance Summary
@@ -520,12 +511,9 @@ To significantly improve their technical interview performance, the candidate sh
 
 ### Transcript 3 — Tricky/Edge Case (Frontend Engineer Intern, Mixed)
 
-============================================================
        🤖  AI MOCK INTERVIEW COACH
-============================================================
   Practice interviews powered by multi-agent AI.
   Get scored on clarity, depth, structure & more.
-============================================================
 
 Let's set up your interview session.
 
@@ -548,13 +536,10 @@ Let's set up your interview session.
 
     Press Enter when you're ready to begin...
 
-============================================================
   MOCK INTERVIEW SESSION STARTING
-============================================================
   Role: Frontend Engineer Intern
   Focus: mixed
   Background: Not provided
-============================================================
 
 
 🎙  Interviewer:
@@ -618,9 +603,7 @@ Interview complete. Generating your feedback report...
 ------------------------------------------------------------
 
 
-============================================================
   📋  FEEDBACK REPORT
-============================================================
 
 # Mock Interview Feedback Report
 **Role:** Frontend Engineer Intern | **Focus:** mixed | **Overall Score:** 3.4/5
@@ -666,9 +649,7 @@ The candidate demonstrated a strong introduction, showcasing their experience wi
 ## One Thing to Remember
 To significantly improve your next interview, focus on developing a deeper understanding of performance optimization techniques and practice explaining complex technical concepts with confidence and clarity. This will not only improve your scores but also demonstrate your ability to apply theoretical knowledge in practical scenarios.
 
-============================================================
 ✅  Report saved to: feedback_frontend_engineer_intern_20260430_161338.md
-============================================================
 
 
 ## Performance Summary
